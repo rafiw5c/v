@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samstr Pro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #0b0f19;
+      color: #e5e7eb;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .container {
+      max-width: 400px;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #fbbf24;
+      font-size: 1.8em;
+    }
+    .card {
+      background-color: #111827;
+      border-radius: 12px;
+      padding: 15px;
+      margin-top: 15px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.05);
+    }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      width: 48%;
+      margin: 10px 1%;
+      background-color: #fbbf24;
+      color: #000;
+      font-weight: 600;
+      padding: 10px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background-color: #f59e0b;
+    }
+    .footer {
+      font-size: 14px;
+      color: #d1d5db;
+      margin-top: 20px;
+      text-align: center;
+    }
+    .footer a {
+      color: #fbbf24;
+      text-decoration: none;
+    }
+    form {
+      display: none;
+      background-color: #1f2937;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+      border: none;
+    }
+    form button {
+      background-color: #fbbf24;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+  </style>
+  <script src="//libtl.com/sdk.js" data-zone="10178796" data-sdk="show_10178796"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🐹 Samstr Pro</h1>
+    <p style="text-align:center;">Watch ads, refer friends, and withdraw securely to bKash / Nagad / Rocket.</p>
+
+    <div class="card" onclick="watchAd()">
+      🎬 <strong>Watch Ads — Earn 100 coins</strong>
+      <p>Complete ad views to earn rewards instantly.</p>
+    </div>
+
+    <div class="card" onclick="referFriend()">
+      🔗 <strong>Refer Friends — 500 coins</strong>
+      <p>Share your referral link and earn bonuses when they join.</p>
+    </div>
+
+    <div class="card" onclick="toggleWithdrawForm()">
+      💸 <strong>Withdraw</strong>
+      <p>Minimum withdrawal: 50,000,000 coins = $10. Processed in 2–24 hours.</p>
+    </div>
+
+    <form id="withdrawForm" onsubmit="submitWithdraw(event)">
+      <label for="method">Withdraw Method:</label>
+      <select id="method" required>
+        <option value="">Select Method</option>
+        <option value="bkash">bKash</option>
+        <option value="nagad">Nagad</option>
+        <option value="rocket">Rocket</option>
+      </select>
+      <input type="text" id="number" placeholder="Enter your number" required />
+      <button type="submit">Submit</button>
+    </form>
+
+    <div style="text-align:center; margin-top:20px;">
+      <a class="btn" href="https://t.me/Samstrw5c_bot" target="_blank">Open Bot</a>
+      <a class="btn" href="https://app.binance.com/uni-qr/JWzusRnX?utm_medium=web_share_copy" target="_blank">Binance Red Packet</a>
+    </div>
+
+    <div class="card">
+      <h3>📜 রুলস এবং তথ্য</h3>
+      <p>💰 প্রতি টাস্ক বা এড দেখলে ১০০ কয়েন পাবেন।<br>
+      👥 রেফার করলে ৫০০ কয়েন পাবেন।<br>
+      💵 মিনিমাম উইথড্র ১০ ডলার (৫০ মিলিয়ন কয়েন = ১০ ডলার)।<br>
+      🏦 উইথড্র সিস্টেম: bKash, Nagad, Rocket।<br>
+      ⏰ পেমেন্ট সময়: ২ থেকে ২৪ ঘণ্টার মধ্যে।<br>
+      ❌ ফেক কাজ করলে কোনো পেমেন্ট দেওয়া হবে না।<br>
+      ✅ রুলস মেনে কাজ করতে হবে।</p>
+      <p>Bot ID: 7971783911<br>
+      Username: @Samstrw5c_bot<br>
+      Name: Samstr<br>
+      Admin: <a href="https://t.me/oliviaroseusa" target="_blank">@oliviaroseusa</a></p>
+    </div>
+
+    <div class="footer">
+      © 2025 Samstr | All rights reserved.
+    </div>
+  </div>
+
+  <script>
+    function watchAd() {
+      show_10178796().then(() => {
+        alert('✅ You earned 100 coins!');
+      });
+    }
+    function referFriend() {
+      window.open('https://t.me/Samstrw5c_bot?start=ref123', '_blank');
+    }
+    function toggleWithdrawForm() {
+      const form = document.getElementById('withdrawForm');
+      form.style.display = form.style.display === 'block' ? 'none' : 'block';
+    }
+    function submitWithdraw(event) {
+      event.preventDefault();
+      const method = document.getElementById('method').value;
+      const number = document.getElementById('number').value;
+      alert(`✅ Withdraw request submitted via ${method.toUpperCase()} (${number}). Payment in 2–24h.`);
+      document.getElementById('withdrawForm').reset();
+      document.getElementById('withdrawForm').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
